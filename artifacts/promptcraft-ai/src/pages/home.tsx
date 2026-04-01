@@ -151,7 +151,7 @@ export default function HomePage() {
       <nav className="fixed top-0 left-0 right-0 z-50 glass border-b border-white/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-500 to-cyan-400 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-teal-400 flex items-center justify-center">
               <Wand2 className="w-4 h-4 text-white" />
             </div>
             <span className="font-bold text-lg">PromptCraft <span className="gradient-text">AI</span></span>
@@ -170,7 +170,7 @@ export default function HomePage() {
             </button>
             <button
               onClick={scrollToTool}
-              className="bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 text-white text-sm font-medium px-4 py-2 rounded-lg transition-all hover:scale-105 active:scale-95"
+              className="bg-gradient-to-r from-blue-500 to-teal-400 hover:opacity-90 text-white text-sm font-medium px-4 py-2 rounded-lg transition-all hover:scale-105 active:scale-95"
               data-testid="button-nav-try"
             >
               Try Now
@@ -219,9 +219,9 @@ export default function HomePage() {
 
       <section className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-20 pb-12">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-violet-600/10 rounded-full blur-3xl animate-pulse-slow" />
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse-slow" />
           <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse-slow" style={{ animationDelay: "1.5s" }} />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-violet-500/5 rounded-full blur-3xl" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-3xl" />
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto text-center space-y-6">
@@ -242,7 +242,7 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <button
               onClick={scrollToTool}
-              className="group flex items-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 text-white font-semibold px-8 py-4 rounded-xl transition-all hover:scale-105 active:scale-95 glow-purple text-lg"
+              className="group flex items-center gap-2 bg-gradient-to-r from-blue-500 to-teal-400 hover:opacity-90 text-white font-semibold px-8 py-4 rounded-xl transition-all hover:scale-105 active:scale-95 glow-purple text-lg"
               data-testid="button-hero-cta"
             >
               Try It Free
@@ -333,7 +333,7 @@ export default function HomePage() {
                     data-testid={`tone-${value}`}
                     className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all ${
                       selectedTone === value
-                        ? "bg-gradient-to-r from-violet-600 to-cyan-500 text-white scale-105"
+                        ? "bg-gradient-to-r from-blue-500 to-teal-400 text-white scale-105"
                         : "bg-white/5 border border-border text-muted-foreground hover:border-primary/30 hover:text-foreground"
                     }`}
                   >
@@ -364,7 +364,7 @@ export default function HomePage() {
               onClick={handleImprove}
               disabled={!inputPrompt.trim() || isLoading}
               data-testid="button-improve"
-              className="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold py-4 rounded-xl transition-all hover:scale-[1.02] active:scale-[0.98] text-base"
+              className="w-full flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold py-4 rounded-xl transition-all hover:scale-[1.02] active:scale-[0.98] text-base"
             >
               {isLoading ? (
                 <>
@@ -520,7 +520,7 @@ export default function HomePage() {
       <section className="py-20 px-4">
         <div className="max-w-3xl mx-auto text-center">
           <div className="glass rounded-3xl p-10 sm:p-14 gradient-border relative overflow-hidden">
-            <div className="absolute inset-0 bg-gradient-to-br from-violet-600/10 to-cyan-500/10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-teal-400/10 pointer-events-none" />
             <div className="relative z-10 space-y-6">
               <div className="text-5xl">✨</div>
               <h2 className="text-3xl sm:text-4xl font-bold">
@@ -531,7 +531,7 @@ export default function HomePage() {
               </p>
               <button
                 onClick={scrollToTool}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-90 text-white font-semibold px-10 py-4 rounded-xl transition-all hover:scale-105 active:scale-95 glow-purple text-lg"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500 to-teal-400 hover:opacity-90 text-white font-semibold px-10 py-4 rounded-xl transition-all hover:scale-105 active:scale-95 glow-purple text-lg"
                 data-testid="button-final-cta"
               >
                 <Wand2 className="w-5 h-5" />
@@ -545,7 +545,7 @@ export default function HomePage() {
       <footer className="border-t border-border py-8 px-4">
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded-md bg-gradient-to-br from-violet-500 to-cyan-400 flex items-center justify-center">
+            <div className="w-6 h-6 rounded-md bg-gradient-to-br from-blue-500 to-teal-400 flex items-center justify-center">
               <Wand2 className="w-3 h-3 text-white" />
             </div>
             <span className="font-semibold text-sm">PromptCraft AI</span>
