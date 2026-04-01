@@ -1,0 +1,109 @@
+Create a modern, high-converting web application called **“PromptCraft AI – Prompt Improver Tool”**.
+
+The purpose of this website is to allow users to input a rough or basic AI prompt and instantly convert it into a **high-quality, structured, professional prompt** written like an experienced prompt engineer.
+
+---
+
+### 🎯 Core Functionality:
+
+* A large input field where users can paste a rough prompt
+* A “Improve Prompt” button
+* An output section that displays the improved prompt
+* A “Copy to Clipboard” button
+* Optional: “Regenerate” button for variations
+
+---
+
+### 🧠 Prompt Improvement Logic:
+
+When the user inputs a rough prompt, transform it into a structured format using this framework:
+
+* Add a clear **Role** (e.g., “Act as an expert…”)
+* Define the **Task**
+* Add **Context**
+* Specify **Tone**
+* Define **Output format**
+* Add constraints like clarity, examples, and step-by-step structure
+
+The output should always be:
+
+* Clear
+* Detailed
+* Beginner-friendly
+* Actionable
+* Professional
+
+---
+
+### 🎨 UI/UX Design Requirements:
+
+* Dark modern UI (similar to AI tools like ChatGPT / Notion AI)
+* Clean, minimal layout with centered card design
+* Rounded corners, soft shadows, glassmorphism feel
+* Smooth animations on button click
+* Responsive design (mobile + desktop)
+
+---
+
+### 🧱 Sections to Include:
+
+1. **Hero Section**
+
+   * Headline: “Turn Any Idea Into a Perfect AI Prompt”
+   * Subtext: “No more bad AI results. Upgrade your prompts instantly.”
+   * CTA button: “Try Now”
+
+2. **Tool Section (Main Feature)**
+
+   * Input box
+   * Improve button
+   * Output box
+   * Copy button
+
+3. **How It Works**
+
+   * Step 1: Enter rough prompt
+   * Step 2: AI enhances it
+   * Step 3: Copy and use
+
+4. **Examples Section**
+
+   * Show before vs after prompts
+
+5. **Benefits Section**
+
+   * Save time
+   * Better AI output
+   * Beginner-friendly
+   * No prompt skills needed
+
+6. **FAQ Section**
+
+   * What is a prompt?
+   * Why improve prompts?
+   * Is it free?
+
+---
+
+### ⚙️ Tech Requirements:
+
+* Use HTML, CSS, and JavaScript (or React if supported)
+* Fast loading and SEO-friendly
+* Clean, readable code structure
+
+---
+
+### 🚀 Advanced Features (if possible):
+
+* Prompt templates (blog, YouTube, coding, etc.)
+* Tone selector dropdown
+* Download as text option
+* History of previous prompts
+
+---
+
+### 💡 Output Expectation:
+
+Generate a fully functional, production-ready website UI with working prompt improvement logic (rule-based or AI-based simulation).
+
+The final result should feel like a real SaaS product, not a basic page.
