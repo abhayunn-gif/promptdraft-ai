@@ -377,4 +377,27 @@
     background-size: 200% 100%;
     animation: shimmer 2s infinite;
   }
+
+  @keyframes banner-shimmer-move {
+    0%   { background-position: -300% center; }
+    100% { background-position: 300% center; }
+  }
+
+  .banner-shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(255,255,255,0.6) 0%,
+      rgba(255,255,255,1) 20%,
+      rgba(255,255,255,0.6) 40%,
+      rgba(255,255,255,1) 60%,
+      rgba(255,255,255,0.6) 80%,
+      rgba(255,255,255,1) 100%
+    );
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: banner-shimmer-move 3s linear infinite;
+    display: inline-block;
+  }
 }

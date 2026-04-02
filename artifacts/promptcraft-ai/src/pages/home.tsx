@@ -148,7 +148,29 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
-      <nav className="fixed top-0 left-0 right-0 z-50 glass border-b border-white/5">
+
+      {/* Animated top banner */}
+      <div className="fixed top-0 left-0 right-0 z-[60] overflow-hidden" style={{ height: "36px" }}>
+        <div className="absolute inset-0 flow-gradient opacity-90" />
+        <div className="absolute inset-0 flex items-center justify-center gap-3">
+          <span className="text-white text-xs sm:text-sm font-semibold tracking-wide animate-pulse-slow select-none">
+            ✦
+          </span>
+          <a
+            href="https://www.youtube.com/@TechBrainHarseet"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative text-white text-xs sm:text-sm font-bold tracking-widest uppercase hover:opacity-80 transition-opacity"
+          >
+            <span className="banner-shimmer">Created by Tech Brain Harseet</span>
+          </a>
+          <span className="text-white text-xs sm:text-sm font-semibold tracking-wide animate-pulse-slow select-none">
+            ✦
+          </span>
+        </div>
+      </div>
+
+      <nav className="fixed left-0 right-0 z-50 glass border-b border-white/5" style={{ top: "36px" }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg flow-gradient flex items-center justify-center">
@@ -217,7 +239,7 @@ export default function HomePage() {
         </div>
       )}
 
-      <section className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-20 pb-12">
+      <section className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-32 pb-12">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-violet-500/10 rounded-full blur-3xl animate-pulse-slow" />
           <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse-slow" style={{ animationDelay: "1.5s" }} />
